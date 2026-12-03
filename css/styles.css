@@ -2,6 +2,7 @@
   box-sizing: border-box;
 }
 
+/*
 :root {
   --color-primary: #f7f5ef;
   --color-primary-dark: #253238;
@@ -10,9 +11,19 @@
   --color-accent: #fff176;
   --color-accent2: #ff7676;
 }
+  */
+
+:root {
+  --color-primary: #ffffff;
+  --color-primary-dark: #020202;
+  --color-hover: #777673;
+  --color-black: #0f172a;
+  --color-accent: #fff176;
+  --color-accent2: #ff7676;
+}
 
 body {
-  font-family: "Courier New", Roboto, serif;
+  font-family: "JetBrains Mono", monospace;
   margin: 0;
   background: var(--color-primary);
   color: var(--color-primary-dark);
@@ -29,10 +40,8 @@ header {
 }
 
 main {
-  max-width: 960px;
-  padding: 48px;
   margin: 0 auto;
-  padding: 40px 20px;
+  padding: 10px 30px;
 }
 
 section {
