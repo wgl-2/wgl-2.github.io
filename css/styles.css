@@ -2,13 +2,14 @@
   box-sizing: border-box;
 }
 body {
-  font-family: "Segoe UI", Roboto, sans-serif;
+  font-family: "Courier New", Roboto, serif;
   margin: 0;
+  padding: 48px;
   background: #f7f5ef;
   color: #253238;
 }
 header {
-  background: linear-gradient(120deg, #db7a4e, #058457);
+  background: linear-gradient(120deg, #363534, #2c2614);
   color: #fff;
   padding: 60px 20px;
   text-align: center;
@@ -16,16 +17,20 @@ header {
 
 main {
   max-width: 960px;
+  padding: 48px;
   margin: 0 auto;
   padding: 40px 20px;
 }
+
 section {
   background: #fff;
+  padding: 48px;
   border-radius: 12px;
   padding: 24px;
   margin-bottom: 24px;
   box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
 }
+
 section h2 {
   margin-top: 0;
   color: #04AA6D;
@@ -37,9 +42,57 @@ footer {
   font-size: 0.9rem;
 }
 
+h1 {
+  font-size:3rem; 
+  margin-bottom:12px;
+}
+
+p {
+  font-size:1.125rem; 
+  line-height:1.7;
+}
+
+mark {
+  background:#fff176; 
+  padding:0 4px;
+}
+
+.features {
+  list-style: none;
+  padding: 30;
+  margin: 30;
+  display: grid;
+  gap: 15px;
+}
+.features li::before {
+  content: "-";
+  color: #171a19;
+  margin-right: 25px;
+}
+
 .card {
   border: 1px solid #dde4f0;
   padding: 24px;
   border-radius: 3px;
   background: #fff;
+}
+
+.site-nav ul {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.site-nav a {
+  display: block;
+  padding: 12px 20px;
+  border-radius: 1px;
+  text-decoration: none;
+  color: #f7f8fa;
+  font-weight: 600;
+}
+.site-nav a:hover, .site-nav a.active {
+  background: #777673;
+  color: #201f1f;
 }
